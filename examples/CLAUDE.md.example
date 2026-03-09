@@ -1,0 +1,43 @@
+# MyApp - ユーザー管理API
+
+## 概要
+
+ユーザー管理APIを提供するバックエンドサービス。認証・認可、プロフィール管理、チーム管理の機能を持つ。
+
+## 技術スタック
+
+- **言語**: TypeScript
+- **ランタイム**: Node.js 20
+- **フレームワーク**: Hono
+- **データベース**: PostgreSQL + Drizzle ORM
+- **テスト**: Vitest
+- **リンター**: ESLint + Prettier
+
+## ワークフロー
+
+このプロジェクトはAI駆動開発ワークフローを使用します。
+
+```
+/requirements → /design → /impl-plan → /implement → /review → /finish
+```
+
+詳細は `.claude/rules/common/workflow-phases.md` を参照。
+
+## プロジェクト構造
+
+```
+src/
+├── domain/          # ドメインモデル
+├── repository/      # データアクセス層
+├── service/         # ビジネスロジック
+├── handler/         # HTTPハンドラー
+├── middleware/       # ミドルウェア
+└── config/          # 設定
+```
+
+## 開発ガイド
+
+- `npm run dev` で開発サーバー起動
+- `npm run test` でテスト実行
+- `npm run lint` でリント実行
+- データベースマイグレーション: `npm run db:migrate`
